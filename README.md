@@ -10,6 +10,7 @@ React Native, Expo SDK 58, JavaScript, expo-sqlite
 
 ## Cách chạy
 npm install
+
 npx expo start
 
 ## Tự kiểm thử (điện thoại Android)
