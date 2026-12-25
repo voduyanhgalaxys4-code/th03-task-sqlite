@@ -27,7 +27,7 @@ export default function App() {
     const text = title.trim();
     if (!text) return Alert.alert('Nhập tên công việc');
     run(async () => {
-      if (editing) await updateTask(editing.id, text, editing.completed);
+      if (editing) await updateTask(editing.id, text, tasks.find((t) => t.id === editing.id).completed);
       else await insertTask(text);
       setTitle('');
       setEditing(null);
