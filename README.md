@@ -14,10 +14,10 @@ npm install
 npx expo start
 
 ## Tự kiểm thử (điện thoại Android)
-- Thêm, sửa, xóa: ĐÃ THỬ
-- Tìm kiếm: ĐÃ THỬ
-- Để trống rồi bấm Thêm: ĐÃ THỬ
-- Đóng app mở lại, dữ liệu còn: ĐÃ THỬ
+- Thêm, sửa, xóa: PASS
+- Tìm kiếm: PASS
+- Để trống rồi bấm Thêm: PASS
+- Đóng app mở lại, dữ liệu còn: PASS
 
 ## Ghi chú thực hành với PLAI
 - Chưa hỏi
